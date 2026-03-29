@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1774820352306,
+      "tag": "0000_safe_human_fly",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+name = "galaxiv"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".svelte-kit/cloudflare"
+
+[vars]
+PUBLIC_GAME_TICK_MS = "10000"
+
+# Add secrets via: wrangler secret put TURSO_DATABASE_URL
+# Add secrets via: wrangler secret put TURSO_AUTH_TOKEN
+# Add secrets via: wrangler secret put SESSION_SECRET
